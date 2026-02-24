@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- SLIDE 02 — External CSS -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACM CSS Glow-Up Lab</title>
+  <link rel="stylesheet" href="../css-demo/styles.css" />
+</head>
+
+<body>
+  <!-- SLIDE 04 — HTML Tags -->
+  <header id="main-header" class="site-header">
+    <h1 class="logo">ACM Web Lab</h1>
+
+    <nav class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#events">Events</a>
+      <a href="#join">Join</a>
+    </nav>
+
+    <a class="btn btn-primary" href="#join">Sign Up</a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Make this page look intentional.</h2>
+
+        <!-- SLIDE 06 — Selectors (ID demo target) -->
+        <p id="paragraph-one" class="muted">
+          Your mission: style layout, spacing, typography, and color — then make it your own vibe.
+        </p>
+
+        <div class="actions">
+          <button class="btn">View Projects</button>
+          <button class="btn btn-outline">Upcoming Events</button>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <p class="badge">Workshop</p>
+        <h3>CSS Fundamentals</h3>
+        <ul class="meta">
+          <li>Selectors</li>
+          <li>Box Model</li>
+          <li>Text & Fonts</li>
+          <li>Layout</li>
+          <li>Colors</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="projects" class="section">
+      <h3 class="section-title">Featured Projects</h3>
+
+      <div class="grid">
+        <article class="card">
+          <h4>Hack Night</h4>
+          <p>Build something small. Ship it.</p>
+          <a class="card-link" href="#">Learn more →</a>
+        </article>
+
+        <article class="card">
+          <h4>CTF Team</h4>
+          <p>Practice cybersecurity challenges weekly.</p>
+          <a class="card-link" href="#">Learn more →</a>
+        </article>
+
+        <article class="card">
+          <h4>Open Source</h4>
+          <p>Contribute to real projects as a group.</p>
+          <a class="card-link" href="#">Learn more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="events" class="section">
+      <h3 class="section-title">Upcoming Events</h3>
+
+      <div class="list">
+        <div class="list-item">
+          <span class="pill">Tue</span>
+          <div>
+            <strong>Resume Roast</strong>
+            <div class="muted">6:00 PM • Room 120</div>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <span class="pill">Thu</span>
+          <div>
+            <strong>Web Dev Night</strong>
+            <div class="muted">7:00 PM • Lab A</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="section join">
+      <h3 class="section-title">Join ACM</h3>
+      <p class="muted">Drop your email and we’ll send meeting info.</p>
+
+      <form class="form" onsubmit="return false;">
+        <input class="input" type="email" placeholder="you@school.edu" />
+        <button class="btn btn-primary" type="submit">Join</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© ACM</span>
+    <span class="muted">Built in a CSS workshop</span>
+  </footer>
+</body>
+</html>

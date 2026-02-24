@@ -1,0 +1,54 @@
+/* =========================================================
+ACM CSS Glow-Up Lab — Starter CSS (intentionally bare)
+========================================================= */
+
+/* SLIDE 01 — Intro to CSS (no code needed) */
+
+/* SLIDE 02 — Ways to Implement CSS (external stylesheet) */
+
+/* SLIDE 03 — Syntax Breakdown */
+ /* Example format:
+ selector {
+   property: value;
+ }
+*/
+
+/* SLIDE 04 — HTML Tags */
+body { background-color: pink; }
+h1 { }
+h2 { }
+p { }
+a { }
+
+/* SLIDE 05 — Box Model Properties */
+.container { }
+.section { }
+.site-header { }
+.card { }
+.list-item { }
+
+/* SLIDE 06 — Selectors */
+.logo { }
+.nav a { }
+#paragraph-one { }
+.muted { }
+
+/* SLIDE 07 — Text & Font Properties */
+.section-title { }
+.badge { }
+.pill { }
+
+/* SLIDE 08 — Background & Layout Properties */
+.hero { }
+.grid { }
+.list { }
+.actions { }
+.site-footer { }
+
+/* SLIDE 09 — Colors */
+.btn { }
+.btn-primary { }
+.btn-outline { }
+.input { }
+
+/* CREATIVITY ZONE (last 10 minutes) */
