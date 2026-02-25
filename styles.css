@@ -14,41 +14,127 @@ ACM CSS Glow-Up Lab — Starter CSS (intentionally bare)
 */
 
 /* SLIDE 04 — HTML Tags */
-body { background-color: pink; }
-h1 { }
+body { 
+  background-color: #FFD700;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #1f2937;
+}
+h1 { 
+  margin: 0;
+}
 h2 { }
-p { }
-a { }
+p { 
+  line-height: 1.5;
+}
+a {
+  color: inherit;
+}
 
 /* SLIDE 05 — Box Model Properties */
-.container { }
-.section { }
-.site-header { }
-.card { }
-.list-item { }
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.section {
+  margin-top: 28px;
+ }
+.site-header {
+  padding: 24px;
+  border-bottom: 1px solid #e5e7eb;
+ }
+.card {
+  padding: 16px;
+  border:  1px solid #e5e7eb;
+ }
+.list-item {
+  padding: 12px 14px;
+  border:  1px solid #e5e7eb;
+ }
 
 /* SLIDE 06 — Selectors */
-.logo { }
-.nav a { }
-#paragraph-one { }
-.muted { }
+.logo {
+  font-weight: 700;
+ }
+.nav a {
+  text-decoration: none;
+  margin-left: 16px;
+ }
+#paragraph-one {
+  font-weight: 500
+ }
+.muted {
+  opacity: 0.8;
+ }
 
 /* SLIDE 07 — Text & Font Properties */
-.section-title { }
-.badge { }
-.pill { }
+.section-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+ }
+.badge {
+  font-size: 12px;
+  font-weight: 700;
+ }
+.pill {
+  font-weight: 700;
+  font-size: 12px;
+ }
+ h2 {
+  font-size: 36px;
+ }
 
 /* SLIDE 08 — Background & Layout Properties */
-.hero { }
-.grid { }
-.list { }
-.actions { }
-.site-footer { }
+.hero {
+  display: flex;
+  gap: 28px;
+  padding: 28px 0;
+  align-items: flex-start;
+ }
+.grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+ }
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+ }
+.actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+ }
+.site-footer {
+  padding: 18px 24px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+ }
 
 /* SLIDE 09 — Colors */
-.btn { }
-.btn-primary { }
-.btn-outline { }
-.input { }
-
-/* CREATIVITY ZONE (last 10 minutes) */
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border:  1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+ }
+.btn-primary {
+  background: salmon;
+  border-color: pink;
+  color: white;
+ }
+.btn-outline {
+  background: transparent;
+ }
+.input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border:  1px solid #e5e7eb;
+  min-width: 220px;
+ }
